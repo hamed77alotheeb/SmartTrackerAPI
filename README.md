@@ -1,4 +1,4 @@
-# Smart Tracker Cloud — نظام ذكي لتحليل حركة الزوار وعدّ العملاء للمتاجر والسوبرماركت
+﻿# Smart Tracker Cloud — نظام ذكي لتحليل حركة الزوار وعدّ العملاء للمتاجر والسوبرماركت
 
 > **ملاحظة:** هذا المستودع مخصص للتوثيق واستعراض واجهة النظام ونتائج الاختبار فقط. الكود المصدري ونماذج الرؤية الحاسوبية محفوظة كملكية خاصة (Private Source) ومتاحة للاستعراض المباشر مع العملاء الجادين عند الطلب.
 
@@ -20,10 +20,10 @@
 ![Auth Screen](screenshots/auth.png)
 
 ### 2. لوحة التحكم والإحصائيات الحية وتحليل المتجر بالذكاء الاصطناعي
-![Store Analysis](screenshots/crowd_analysis.jpg)
+![Store Analysis](screenshots/crowd_analysis.png)
 
 ### 3. اختبار الدقة في الممرات المزدحمة (13 شخصاً في 75ms) ووحدة التتبع المباشر
-![Video Tracking](screenshots/video_tracking.jpg)
+![Video Tracking](screenshots/video_tracking.png)
 
 ## المطور (Developer)
 
